@@ -52,6 +52,10 @@ src/
 npm install
 cp .env.example .env      # sonra .env'i doldur (aşağıya bak)
 npm start                 # QR çıkar -> WhatsApp'tan okut
+
+---
+npm run chat              # terminal üzerinde çalıştırma
+---
 ```
 
 ### Ücretsiz LLM anahtarı (sıfır maliyet)
