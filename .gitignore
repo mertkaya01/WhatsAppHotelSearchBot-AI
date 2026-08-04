@@ -1,0 +1,18 @@
+# Node.js bagimliliklari (npm install ile tekrar uretilir)
+node_modules/
+
+# whatsapp-web.js oturum verisi (WhatsApp giris bilgin - GIZLI, asla paylasma!)
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Ortam degiskenleri (LLM API anahtari burada - GIZLI)
+.env
+
+# Loglar
+*.log
+logs/
+
+# Yerel editor/araclar
+.claude/
+.idea/
+.vscode/
